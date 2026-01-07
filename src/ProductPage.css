@@ -1,0 +1,63 @@
+*{
+  font-family:'Courier New', Courier, monospace;
+  font-weight: bolder;
+}
+.page-container {
+  height: 100vh;
+  padding: 50px;
+  font-family: Arial, sans-serif;
+  background-color: rgba(255, 235, 205, 0.219);
+  text-align: center;
+}
+
+.title {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+  color: #065dc0;
+}
+
+.product-grid {
+  display: flex;
+  gap: 30px;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.product-card {
+  background: whitesmoke;
+  padding: 10px;
+  border-radius: 10px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  max-width: 200px;
+  text-align: center;
+}
+
+.product-image {
+  width: 100%;
+  border-radius: 8px;
+}
+
+.product-name {
+  font-size: 1.2rem;
+  margin: 10px 0;
+}
+
+.product-price {
+  color: rgb(0, 0, 0);
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+.buy-button {
+  background-color: rgba(221, 208, 145, 0.74);
+  color: rgb(0, 0, 0);
+  padding: 10px 15px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.buy-button:hover {
+  background-color: #00852133;
+}
